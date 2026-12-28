@@ -44,7 +44,7 @@ export const en: Dict = {
       'I build ETL/ELT pipelines on Snowflake and AWS, and the APIs that put those data to work in production.',
     metrics: [
       {
-        // MISSING METRIC: his dates (Jul 2022 → today) add up to over 4 years.
+        // MISSING METRIC: his dates (Jun 2023 → today) add up to over 3 years.
         value: '3+',
         label: 'years of experience',
       },
@@ -81,8 +81,8 @@ export const en: Dict = {
         id: 'timia',
         role: 'Software Engineer',
         company: 'TIMIA',
-        contract: 'Project-based contract, 3 months',
-        period: 'Mar — May 2026',
+        contract: 'Project-based contract',
+        period: 'Feb — Jun 2026',
         location: 'Spain',
         bullets: [
           // MISSING METRIC: sources integrated and volume processed.
@@ -118,7 +118,7 @@ export const en: Dict = {
         role: 'Information Analyst & Software Developer',
         company: 'GECELCA S.A.S',
         contract: null,
-        period: 'Jul 2022 — Dec 2024',
+        period: 'Jun 2023 — Dec 2024',
         location: 'Barranquilla, Colombia',
         bullets: [
           // MISSING METRIC: how many applications and how many internal users.
@@ -220,7 +220,7 @@ export const en: Dict = {
         id: 'revotic',
         role: 'Trainer in technology and teaching methods',
         org: 'REVOTIC programme — Government of Magdalena and Universidad Americana',
-        period: 'Jun — Dec 2025',
+        period: 'Jun — Dec 2024',
         // MISSING METRIC: how many teachers went through the programme.
         description:
           'Trained teachers in computational thinking, digital tools and classroom innovation, and designed the programme content.',

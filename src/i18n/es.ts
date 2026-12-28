@@ -51,7 +51,7 @@ export const es = {
       'Construyo pipelines ETL/ELT en Snowflake y AWS, y las APIs que ponen esos datos a trabajar en producción.',
     metrics: [
       {
-        // FALTA MÉTRICA: sus fechas (jul 2022 → hoy) dan más de 4 años.
+        // FALTA MÉTRICA: sus fechas (jun 2023 → hoy) dan más de 3 años.
         // Se mantiene el "3+" que él declara hasta que confirme el cambio.
         value: '3+',
         label: 'años de experiencia',
@@ -93,8 +93,8 @@ export const es = {
         company: 'TIMIA',
         // Rótulo confirmado por Eduver: fue un encargo con alcance y fecha de
         // fin definidos desde el inicio, no un empleo interrumpido.
-        contract: 'Contrato por proyecto, 3 meses',
-        period: 'mar — may 2026',
+        contract: 'Contrato por proyecto',
+        period: 'feb — jun 2026',
         location: 'España',
         bullets: [
           // FALTA MÉTRICA: número de fuentes integradas y volumen procesado.
@@ -132,7 +132,7 @@ export const es = {
         role: 'Analista de Información y Desarrollador de Software',
         company: 'GECELCA S.A.S',
         contract: null,
-        period: 'jul 2022 — dic 2024',
+        period: 'jun 2023 — dic 2024',
         location: 'Barranquilla, Colombia',
         bullets: [
           // FALTA MÉTRICA: cuántas aplicaciones y cuántos usuarios internos.
@@ -239,7 +239,7 @@ export const es = {
         id: 'revotic',
         role: 'Formador en tecnología y metodologías educativas',
         org: 'Diplomado REVOTIC — Gobernación del Magdalena y Universidad Americana',
-        period: 'jun — dic 2025',
+        period: 'jun — dic 2024',
         // FALTA MÉTRICA: cuántos docentes pasaron por la formación.
         description:
           'Capacité a docentes en pensamiento computacional, herramientas digitales e innovación en el aula, y diseñé los contenidos del programa.',
